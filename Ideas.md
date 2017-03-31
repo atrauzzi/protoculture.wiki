@@ -16,10 +16,11 @@ Lots of generics!
   - Keyed reducer plugins
  - Environment variables, suite-level load.
  - A federate-able event bus that is invoked via and publishes received events via `redux`
-  - Targets
-    - Local/`window`/`postMessage`
-    - Listeners
-    - Message queues and other socket-y kinda things
+   - Targets/listens to
+     - Local/`window`/`postMessage`
+     - Listeners
+     - Message queues and other socket-y kinda things
+     - Other iframes
   - Layers?
     - Contains a list of targets?
     - I dunno.
