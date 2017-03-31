@@ -4,6 +4,7 @@ Lots of generics!
  - Asynchronous application kickoff
   - All user-authored code will be behind `async`/`Promise` APIs
   - App will integrate `wtfnode` and a heartbeat to assist with determining when server-side processes run long
+ - Create dependency injector and call service providers -- yay!
  - Suites for building multiple apps
  - Redux, always
   - Base data structure for state. 
