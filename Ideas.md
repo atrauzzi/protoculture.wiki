@@ -7,7 +7,7 @@ Lots of generics!
  - Suites for building multiple apps
  - Redux, always
   - Base data structure for state. 
-    - `platform` (`console`, `azure`, `gcloud`, `null`)
+    - `platform` (`console`, `azure`, `gcloud`, `electron`, `null`)
     - `runtime` (`nodejs`, `browser`)
     - `environment`
     - `configuration`
