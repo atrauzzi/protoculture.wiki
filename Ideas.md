@@ -1,12 +1,7 @@
 Lots of generics!
 
- - Single API to code against for any type of application
- - Asynchronous application kickoff
-  - All user-authored code will be behind `async`/`Promise` APIs
   - App will integrate `wtfnode` and a heartbeat to assist with determining when server-side processes run long
- - Create dependency injector and call service providers -- yay!
- - Suites for building multiple apps
- - Redux, always
+  - Redux, always
   - Base data structure for state. 
     - `platform` (`console`, `azure`, `gcloud`, `electron`, `null`)
     - `runtime` (`nodejs`, `browser`)
@@ -21,6 +16,3 @@ Lots of generics!
      - Listeners
      - Message queues and other socket-y kinda things
      - Other iframes
-  - Layers?
-    - Contains a list of targets?
-    - I dunno.
