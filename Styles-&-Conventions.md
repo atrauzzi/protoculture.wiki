@@ -1,4 +1,4 @@
-This is a living document! As we improve our React project structure, this document will be updated.
+This is a living document!
 
 ## General
 
