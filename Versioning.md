@@ -1,4 +1,4 @@
  - Follow semver
- - *.0.* releases are unstable
- - *.0.0 releases are breaking
- - *.+.* releases are fixes
+ - `*.0.*` releases are unstable
+ - `*.0.0` releases are breaking
+ - `*.+.*` releases are fixes
