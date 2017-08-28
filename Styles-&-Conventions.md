@@ -17,8 +17,8 @@ This is a living document!
  
  - Code style
    ```typescript
-   import _ from "lodash";
-   import React from "react";
+   import * as _ from "lodash";
+   import * as React from "react";
 
 
    export class MyReactComponent extends React.Component<Props, State> {
