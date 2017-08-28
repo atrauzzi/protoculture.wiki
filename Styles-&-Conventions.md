@@ -69,8 +69,10 @@ This is a living document!
            // It's okay to let a method like this fall through and return nothing if it serves you.
        }
 
+       // All event handling blocks should be async.
        protected async uiEventHappened(identifier: string) {
 
+            // Thunktors should return promises!
             await this.props.conductBusinessAction(identifier);
        }
    }
