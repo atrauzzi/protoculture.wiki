@@ -39,7 +39,7 @@ This is a living document!
                <input
                    name="my_checkbox"
                    value="When an element has lots of attributes, chop them down."
-                   onChange={() => "Especially when there are callbacks!"}
+                   onChange={(e) => this.uiEventHappened(e.target.value)}
                    ref={(element) => this.myCheckboxElement = element}
                    type="checkbox"
                    checked={true}
@@ -67,6 +67,11 @@ This is a living document!
            }
            
            // It's okay to let a method like this fall through and return nothing if it serves you.
+       }
+
+       protected async uiEventHappened(identifier: string) {
+
+            await this.props.conductBusinessAction(identifier);
        }
    }
    ```
